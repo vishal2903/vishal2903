@@ -31,12 +31,6 @@ Currently deep in MCP Apps infrastructure. Betting that MCP plugins with Gen UI 
 
 ---
 
-### Stats
-
-![Vishal's GitHub stats](https://github-readme-stats.vercel.app/api?username=vishal2903&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishal2903&layout=compact&theme=github_dark&hide_border=true)
-
----
 
 **R&D Engineer, 100xEngineers**  
 Bangalore · [iamvishal.inbox@gmail.com](mailto:iamvishal.inbox@gmail.com)
