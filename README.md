@@ -14,7 +14,7 @@ Every project starts with _"what feedback loop closes this?"_ and works backward
 
 | Project | What it does | Impact |
 |---------|-------------|--------|
-| [Sentiment Analytics Engine](https://github.com/vishal2903/Sentiment-analytics-engine-for-AI-agents) | Clusters emerging topics from agent conversations into PM-ready insights | Built for Agnost AI assignment |
+| [Sentiment Analytics Engine](https://github.com/vishal2903/Sentiment-analytics-engine-for-AI-agents) | Clusters emerging topics from agent conversations into PM-ready insights | Built for Agnostic AI agents |
 | [EDITH](https://edith-zeno.vercel.app/) | 7+ AI agents on Docker VPS behind Tailscale mesh. Research aggregation, resume screening, content gen. Self-healing, zero human touch. | Reclaimed 20+ hrs/week for leadership |
 | [Sage Dashboard](https://sage-dashboard-100x.vercel.app/) | Conversation intelligence across 1000+ monthly sessions. Closed feedback loop -- confusion signals feed back into content automatically. | 89.6% self-service resolution |
 | [100x Plugin Store](https://100x-plugin-store.vercel.app) | Community MCP plugin ecosystem. Moved from storing knowledge to using tools directly inside your environment. | Live, community-maintained |
