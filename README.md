@@ -1,6 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:22c55e,100:0d1117&height=120&section=header&text=Vishal%20Sharma&fontSize=36&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=22C55E&width=500&lines=R%26D+Engineer+%40+100xEngineers;Building+production+AI+systems;I+think+in+systems%2C+not+features)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=22C55E&width=500&lines=A%26I+Engineer+%40+Powersmy.biz;Building+production+AI+systems;I+think+in+systems%2C+not+features)](https://git.io/typing-svg)
 
 ---
 
